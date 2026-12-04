@@ -1,0 +1,8 @@
+[
+  {
+    "name": "upgradepilot-prod",
+    "description": "UpgradePilot production deployment target",
+    "account": "782624259456",
+    "region": "us-east-1"
+  }
+]

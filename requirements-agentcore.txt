@@ -1,0 +1,8 @@
+# UpgradePilot — AgentCore-specific dependencies (Phase 13)
+# Install alongside requirements.txt when deploying to AgentCore Runtime.
+#
+# Usage:
+#   pip install -r requirements.txt -r requirements-agentcore.txt
+
+# Amazon Bedrock AgentCore Runtime SDK
+bedrock-agentcore==0.1.7

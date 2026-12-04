@@ -1,0 +1,15 @@
+{
+  "name": "upgradepilot",
+  "version": 1,
+  "runtimes": [
+    {
+      "name": "upgradepilot_runtime",
+      "description": "UpgradePilot AI Dependency Release Engineer — Strands agent with Nova 2 Lite via Amazon Bedrock",
+      "build": "CodeZip",
+      "entrypoint": "agentcore_runtime.py",
+      "codeLocation": ".",
+      "runtimeVersion": "PYTHON_3_13",
+      "networkMode": "PUBLIC"
+    }
+  ]
+}
